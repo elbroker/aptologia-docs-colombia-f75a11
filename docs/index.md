@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (604 estudios)
+# Estudios de vivienda: Colombia — Aptología (605 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -438,6 +438,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Alquiler en Tocancipa (Colombia) vs Toulouse (Francia): Toulouse (Francia) es 1,3 veces más caro en dólares (diciembre de 2026)](comparar-alquiler-tocancipa-co-vs-toulouse-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-alquiler-tocancipa-co-vs-toulouse-fr>
 - [Arriendo de vivienda de 3 habitaciones en La-ceja (Colombia): mediana $ 3.355.000 para 97 m² (diciembre de 2026)](precio-3-habitaciones-arriendo-la-ceja-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-3-habitaciones-arriendo-la-ceja-colombia>
 - [Arriendo de vivienda de estudio o 1 habitación en Circunvalar, Pereira (Colombia): mediana $ 1.695.000 para 39 m² (diciembre de 2026)](precio-estudio-o-1-habitacion-arriendo-circunvalar-pereira-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-estudio-o-1-habitacion-arriendo-circunvalar-pereira-colombia>
+- [Arriendo de vivienda de estudio o 1 habitación en Fatima, La-ceja (Colombia): mediana $ 1.285.000 para 41 m² (diciembre de 2026)](precio-estudio-o-1-habitacion-arriendo-fatima-la-ceja-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-estudio-o-1-habitacion-arriendo-fatima-la-ceja-colombia>
 - [Arriendo en A-s-d-, Bogotá (Colombia): precio mediano $ 2.382.500 al mes y $ 35.355 por m² (diciembre de 2026)](indice-precios-arriendo-a-s-d-bogota-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-a-s-d-bogota-colombia>
 - [Arriendo en Altos-del-limon, Barranquilla (Colombia): la administración suma $ 230.000 al mes, el 12,8 % del arriendo (diciembre de 2026)](costo-administracion-arriendo-altos-del-limon-barranquilla-colombia.md) — estudio: <https://www.aptologia.com/estudios/costo-administracion-arriendo-altos-del-limon-barranquilla-colombia>
 - [Arriendo en Antonio-narino, Medellín (Colombia): precio mediano $ 3.007.500 al mes y $ 43.452 por m² (diciembre de 2026)](indice-precios-arriendo-antonio-narino-medellin-colombia.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-arriendo-antonio-narino-medellin-colombia>
